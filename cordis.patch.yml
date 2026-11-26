@@ -1,0 +1,4 @@
+# dsh-token-cost bundle patch: one insert over the profile root.
+- insert:
+    - id: token-cost
+      name: 'dsh-token-cost'
