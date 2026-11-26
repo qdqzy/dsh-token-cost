@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="760" height="440" rx="12" fill="#f7f7f8"/>
+
+  <!-- caption -->
+  <text x="30" y="34" font-size="12" fill="#8a8a93">DeepSeek Harness · composer stat bar / 输入框上方统计栏</text>
+
+  <!-- composer dock bar -->
+  <rect x="24" y="48" width="712" height="48" rx="10" fill="#ffffff" stroke="#e5e5e7"/>
+
+  <!-- usage pill (built-in) -->
+  <circle cx="54" cy="72" r="8" fill="none" stroke="#8a8a93" stroke-width="1.6"/>
+  <path d="M50 68 h8 M50 72 h8 M50 76 h8" stroke="#8a8a93" stroke-width="1.4" fill="none"/>
+  <text x="70" y="76" font-size="13" fill="#6f6f78">用量 12.3k tok</text>
+
+  <!-- cost pill (this plugin) -->
+  <rect x="196" y="58" width="120" height="28" rx="6" fill="#0f9464" opacity="0.14"/>
+  <text x="208" y="77" font-size="13" font-weight="600" fill="#0f9464">≈ $0.0123</text>
+
+  <!-- annotation arrow to cost pill -->
+  <line x1="256" y1="98" x2="256" y2="120" stroke="#0f9464" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <text x="256" y="134" font-size="11" fill="#0f9464" text-anchor="middle">this plugin / 本插件新增</text>
+
+  <!-- dialog card -->
+  <rect x="24" y="156" width="360" height="264" rx="12" fill="#ffffff" stroke="#e5e5e7"/>
+  <text x="44" y="186" font-size="14" font-weight="600" fill="#1f1f26">推理费用估算 / Cost</text>
+  <text x="340" y="186" font-size="13" font-weight="600" fill="#0f9464" text-anchor="end">≈ $0.0123</text>
+  <line x1="44" y1="202" x2="340" y2="202" stroke="#e5e5e7" stroke-width="1"/>
+
+  <text x="44" y="230" font-size="12" fill="#1f1f26">deepseek-official/deepseek-v4-pro</text>
+  <text x="340" y="230" font-size="12" fill="#1f1f26" text-anchor="end">$0.0037</text>
+  <text x="44" y="250" font-size="12" fill="#8a8a93">输入 1.3k tok</text>
+  <text x="340" y="250" font-size="12" fill="#8a8a93" text-anchor="end">输出 500 tok</text>
+
+  <text x="44" y="290" font-size="12" fill="#1f1f26">deepseek-official/deepseek-flash</text>
+  <text x="340" y="290" font-size="12" fill="#1f1f26" text-anchor="end">$0.0021</text>
+  <text x="44" y="310" font-size="12" fill="#8a8a93">输入 2.0k tok</text>
+  <text x="340" y="310" font-size="12" fill="#8a8a93" text-anchor="end">输出 900 tok</text>
+
+  <line x1="44" y1="340" x2="340" y2="340" stroke="#e5e5e7" stroke-width="1"/>
+  <text x="44" y="366" font-size="13" font-weight="600" fill="#1f1f26">总计 / Total</text>
+  <text x="340" y="366" font-size="13" font-weight="600" fill="#0f9464" text-anchor="end">≈ $0.0058</text>
+
+  <!-- side annotation -->
+  <text x="420" y="230" font-size="13" fill="#6f6f78">实时刷新，按模型统计，会话总金额。</text>
+  <text x="420" y="254" font-size="13" fill="#6f6f78">Real-time, per-model, session total.</text>
+  <text x="420" y="290" font-size="12" fill="#b0b0b8">未配置价格的模型显示“未定价 / unpriced”。</text>
+  <text x="420" y="314" font-size="12" fill="#b0b0b8">Unpriced models show “unpriced”.</text>
+</svg>
