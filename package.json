@@ -2,6 +2,11 @@
   "name": "dsh-token-cost",
   "version": "0.1.0",
   "description": "Show token cost (per model + session total) next to the token usage pill in the DeepSeek Harness UI, updating in real time.",
+  "homepage": "https://github.com/qdqzy/dsh-token-cost",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/qdqzy/dsh-token-cost.git"
+  },
   "type": "module",
   "main": "lib/index.js",
   "exports": {
